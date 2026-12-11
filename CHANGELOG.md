@@ -1,3 +1,11 @@
+## [1.3.9](https://github.com/cwaits6/apk-datasource/compare/v1.3.8...v1.3.9) (2026-12-11)
+
+### Dependencies
+
+* **deps:** Update actions/create-github-app-token action to v3.4.0 ([#76](https://github.com/cwaits6/apk-datasource/issues/76)) ([226165c](https://github.com/cwaits6/apk-datasource/commit/226165ca5f94f0fdf3ff0c2a84aed954f3fcce43))
+* **deps:** Update actions/setup-go action to v7.1.0 ([#75](https://github.com/cwaits6/apk-datasource/issues/75)) ([ef4e9eb](https://github.com/cwaits6/apk-datasource/commit/ef4e9ebc93e85736a5db755d1774e3e24fd0895b))
+* **deps:** Update opentelemetry-go monorepo ([#77](https://github.com/cwaits6/apk-datasource/issues/77)) ([95feb96](https://github.com/cwaits6/apk-datasource/commit/95feb96df95c8d507bfab0f19d0d2c7ea8644e2a))
+
 ## [1.3.8](https://github.com/cwaits6/apk-datasource/compare/v1.3.7...v1.3.8) (2026-11-18)
 
 ### Dependencies
