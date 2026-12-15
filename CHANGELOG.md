@@ -1,3 +1,9 @@
+## [1.3.10](https://github.com/cwaits6/apk-datasource/compare/v1.3.9...v1.3.10) (2026-12-15)
+
+### Dependencies
+
+* **deps:** Update dependency go-1.27 to v1.27.5-r0 ([#78](https://github.com/cwaits6/apk-datasource/issues/78)) ([ae2ed9d](https://github.com/cwaits6/apk-datasource/commit/ae2ed9da70691fa599f1f388c8c172cacf6561eb))
+
 ## [1.3.9](https://github.com/cwaits6/apk-datasource/compare/v1.3.8...v1.3.9) (2026-12-11)
 
 ### Dependencies
